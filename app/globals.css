@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --old-lace: #F7F1E1;
+  --bone: #E3D8C1;
+  --goldenrod: #B4B33D;
+  --coyote: #B17548;
+  --earth-green: #3F3F2C;
+  --kobicha: #66371B;
+
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+}
+
+@theme inline {
+  --color-old-lace: var(--old-lace);
+  --color-bone: var(--bone);
+  --color-goldenrod: var(--goldenrod);
+  --color-coyote: var(--coyote);
+  --color-earth-green: var(--earth-green);
+  --color-kobicha: var(--kobicha);
+
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--old-lace);
+  color: var(--earth-green);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bone);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--coyote);
+  border-radius: 3px;
+}
